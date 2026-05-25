@@ -1,0 +1,120 @@
+{
+  "scenario": "sybil_farm_detected",
+  "description": "Suspected sybil farm with 12 wallets sharing behavioral fingerprints",
+  "wallets": [
+    {
+      "wallet_id": "0xABCD1234",
+      "player_id": "player_001",
+      "created_at": "2024-01-15T08:00:00Z",
+      "total_matches": 842,
+      "win_rate": 0.97,
+      "avg_session_duration_s": 42,
+      "daily_reward_claims": 24,
+      "unique_opponents": 3,
+      "ip_hash": "ip_hash_A",
+      "device_fingerprint": "fp_001",
+      "token_balance": 48200,
+      "nft_count": 7,
+      "referral_chain_depth": 4,
+      "flags": ["high_win_rate", "low_session_variance", "repeated_opponents"]
+    },
+    {
+      "wallet_id": "0xABCD1235",
+      "player_id": "player_002",
+      "created_at": "2024-01-15T08:03:00Z",
+      "total_matches": 839,
+      "win_rate": 0.96,
+      "avg_session_duration_s": 41,
+      "daily_reward_claims": 24,
+      "unique_opponents": 3,
+      "ip_hash": "ip_hash_A",
+      "device_fingerprint": "fp_001",
+      "token_balance": 47900,
+      "nft_count": 7,
+      "referral_chain_depth": 4,
+      "flags": ["high_win_rate", "low_session_variance", "repeated_opponents"]
+    },
+    {
+      "wallet_id": "0xABCD1236",
+      "player_id": "player_003",
+      "created_at": "2024-01-15T08:06:00Z",
+      "total_matches": 851,
+      "win_rate": 0.97,
+      "avg_session_duration_s": 43,
+      "daily_reward_claims": 24,
+      "unique_opponents": 3,
+      "ip_hash": "ip_hash_A",
+      "device_fingerprint": "fp_002",
+      "token_balance": 49100,
+      "nft_count": 7,
+      "referral_chain_depth": 4,
+      "flags": ["high_win_rate", "low_session_variance"]
+    },
+    {
+      "wallet_id": "0xDEAD0001",
+      "player_id": "player_004",
+      "created_at": "2024-01-16T10:00:00Z",
+      "total_matches": 820,
+      "win_rate": 0.95,
+      "avg_session_duration_s": 40,
+      "daily_reward_claims": 23,
+      "unique_opponents": 4,
+      "ip_hash": "ip_hash_B",
+      "device_fingerprint": "fp_003",
+      "token_balance": 46500,
+      "nft_count": 6,
+      "referral_chain_depth": 3,
+      "flags": ["high_win_rate", "low_session_variance"]
+    },
+    {
+      "wallet_id": "0xDEAD0002",
+      "player_id": "player_005",
+      "created_at": "2024-01-16T10:04:00Z",
+      "total_matches": 815,
+      "win_rate": 0.94,
+      "avg_session_duration_s": 39,
+      "daily_reward_claims": 23,
+      "unique_opponents": 4,
+      "ip_hash": "ip_hash_B",
+      "device_fingerprint": "fp_003",
+      "token_balance": 46100,
+      "nft_count": 6,
+      "referral_chain_depth": 3,
+      "flags": ["high_win_rate"]
+    },
+    {
+      "wallet_id": "0xLEGIT9999",
+      "player_id": "player_006",
+      "created_at": "2023-06-01T14:22:00Z",
+      "total_matches": 312,
+      "win_rate": 0.61,
+      "avg_session_duration_s": 1840,
+      "daily_reward_claims": 3,
+      "unique_opponents": 87,
+      "ip_hash": "ip_hash_C",
+      "device_fingerprint": "fp_legit_01",
+      "token_balance": 8200,
+      "nft_count": 2,
+      "referral_chain_depth": 1,
+      "flags": []
+    }
+  ],
+  "sessions": [
+    {"wallet_id": "0xABCD1234", "session_id": "s001", "start": "2024-01-20T09:00:00Z", "end": "2024-01-20T09:00:42Z", "actions": 18, "result": "win"},
+    {"wallet_id": "0xABCD1234", "session_id": "s002", "start": "2024-01-20T09:01:30Z", "end": "2024-01-20T09:02:12Z", "actions": 18, "result": "win"},
+    {"wallet_id": "0xABCD1235", "session_id": "s003", "start": "2024-01-20T09:00:05Z", "end": "2024-01-20T09:00:46Z", "actions": 18, "result": "win"},
+    {"wallet_id": "0xLEGIT9999", "session_id": "s004", "start": "2024-01-20T14:00:00Z", "end": "2024-01-20T14:30:45Z", "actions": 94, "result": "loss"}
+  ],
+  "economy": {
+    "total_tokens_in_circulation": 12000000,
+    "daily_emission_cap": 500000,
+    "suspected_farm_drain_pct": 0.18,
+    "avg_legitimate_daily_earn": 420
+  },
+  "metadata": {
+    "game": "CryptoArena",
+    "chain": "Polygon",
+    "analysis_date": "2024-01-21",
+    "analyst": "AntiBot Arena v0.1"
+  }
+}

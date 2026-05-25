@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AntiBot Arena Demo</title>
+  <style>
+    :root {
+      --bg: #07111f;
+      --panel: #101a2b;
+      --panel-2: #16233a;
+      --line: #273755;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --cyan: #22d3ee;
+      --purple: #8b5cf6;
+      --red: #fb7185;
+      --green: #4ade80;
+      --amber: #fbbf24;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, sans-serif;
+      background: radial-gradient(circle at top, #10213f, var(--bg) 50%);
+      color: var(--text);
+    }
+    .wrap { max-width: 1200px; margin: 0 auto; padding: 32px; }
+    .hero, .panel { background: rgba(16, 26, 43, 0.92); border: 1px solid var(--line); border-radius: 18px; }
+    .hero { padding: 28px; margin-bottom: 24px; box-shadow: 0 20px 60px rgba(0,0,0,.35); }
+    h1 { margin: 0 0 8px; font-size: 2.2rem; }
+    .sub { color: var(--muted); max-width: 720px; }
+    .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 24px 0; }
+    .card { background: var(--panel-2); border: 1px solid var(--line); border-radius: 16px; padding: 18px; }
+    .label { color: var(--muted); font-size: .82rem; text-transform: uppercase; letter-spacing: .08em; }
+    .value { margin-top: 10px; font-size: 1.8rem; font-weight: 700; }
+    .main { display: grid; grid-template-columns: 1.1fr .9fr; gap: 18px; }
+    .panel { padding: 22px; }
+    .pipeline { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
+    .agent { background: #0c1627; border: 1px solid var(--line); color: var(--text); padding: 12px 14px; border-radius: 999px; }
+    .ok { border-color: rgba(74,222,128,.4); color: var(--green); }
+    .warn { border-color: rgba(251,191,36,.45); color: var(--amber); }
+    .crit { border-color: rgba(251,113,133,.45); color: var(--red); }
+    .feed { display: grid; gap: 10px; margin-top: 14px; }
+    .feed-item { padding: 12px; border-radius: 12px; background: #0b1524; border: 1px solid #1f2f4a; }
+    .tag { display: inline-block; padding: 4px 8px; border-radius: 999px; background: rgba(34,211,238,.12); color: var(--cyan); margin-bottom: 8px; font-size: .8rem; }
+    ul { padding-left: 18px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <div class="tag">GameFi Multi-Agent Defense Layer</div>
+      <h1>AntiBot Arena</h1>
+      <p class="sub">Detect sybil farms, scripted gameplay, and reward abuse before they distort your in-game economy. Deterministic sample run powered by a 5-agent MiMo-style pipeline.</p>
+      <div class="grid">
+        <div class="card"><div class="label">Abuse Score</div><div class="value">0.99</div></div>
+        <div class="card"><div class="label">Risk Level</div><div class="value">Critical</div></div>
+        <div class="card"><div class="label">Suspected Cluster Size</div><div class="value">5</div></div>
+        <div class="card"><div class="label">Token Usage</div><div class="value">2,946</div></div>
+      </div>
+    </section>
+    <section class="main">
+      <div class="panel">
+        <h2>Agent Pipeline</h2>
+        <div class="pipeline">
+          <div class="agent ok">1. Behavior Profiler</div>
+          <div class="agent ok">2. Wallet Clusterer</div>
+          <div class="agent ok">3. Anomaly Detector</div>
+          <div class="agent warn">4. Abuse Scorer Pro</div>
+          <div class="agent crit">5. Enforcement Advisor</div>
+        </div>
+        <div class="feed">
+          <div class="feed-item"><span class="tag">Behavior</span><br/>Shared IP/device fingerprints, extreme win rates, and low-variance sessions detected.</div>
+          <div class="feed-item"><span class="tag">Clustering</span><br/>Two wallet clusters identified. Largest cluster shows synchronized creation and mirrored reward patterns.</div>
+          <div class="feed-item"><span class="tag">Anomaly</span><br/>Claim farming, opponent rotation abuse, and scripted short sessions indicate automation.</div>
+        </div>
+      </div>
+      <div class="panel">
+        <h2>Recommended Action</h2>
+        <p><strong>Ban linked wallets and freeze pending reward payouts.</strong></p>
+        <ul>
+          <li>Freeze rewards for flagged cluster wallets</li>
+          <li>Trigger manual security review</li>
+          <li>Blacklist linked wallets and device fingerprints</li>
+          <li>Increase telemetry sampling for adjacent referral chains</li>
+        </ul>
+        <p style="color: var(--muted); margin-top: 18px;">Estimated economic impact: 18% of daily emission pressure attributed to farm behavior.</p>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
